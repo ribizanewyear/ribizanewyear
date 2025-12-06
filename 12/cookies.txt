@@ -1,0 +1,7 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+.ribiza.ru	TRUE	/	FALSE	1999999999	__ddg8_	Zxy2TInyJx5CfKvc
+.ribiza.ru	TRUE	/	FALSE	1999999999	__ddg10_	1765021132
+.ribiza.ru	TRUE	/	FALSE	1999999999	__ddg9_	95.25.130.118
+.ribiza.ru	TRUE	/	FALSE	1999999999	__ddg1_	9ljLAc9LK4Gt2ddkUpA5
+
